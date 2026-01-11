@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Flask App</title>
+</head>
+<body>
+    <nav>
+        <a href="{{ url_for( 'hello_world' )}}">Home</a> | 
+        <a href="{{ url_for( 'about' )}}">About</a>
+    </nav>
+    <hr>
+
+    {% block body %}{% endblock %}
+
+    <hr>
+    <footer>
+        <p>Copyright 2025 - Made with Flask</p>
+    </footer>
+</body>
+</html>
